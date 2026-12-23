@@ -1,0 +1,1002 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费88免费b2b网站_免费B2B信息发布平台_免费88商贸网</title>
+<meta name="description" content="免费88免费b2b网站是免费信息发布找商机平台，提供免费B2B企业黄页、供求信息发布、产品推广与买家资源，帮助中小企业低成本获客。">
+<meta name="keywords" content="免费88免费b2b网站,免费B2B信息发布平台,免费88商贸网,免费发布供求信息,B2B企业黄页">
+<meta name="theme-color" content="#0f4c81">
+<link rel="canonical" href="https://www.example-b2b.cn/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="免费88免费b2b网站_免费B2B信息发布平台_免费88商贸网">
+<meta property="og:description" content="免费88免费b2b网站是免费信息发布找商机平台，提供免费B2B企业黄页、供求信息发布、产品推广与买家资源。">
+<style>
+  :root{
+    --brand:#0f4c81;
+    --brand-dark:#0a3557;
+    --brand-light:#e8f1f9;
+    --accent:#ff7a2f;
+    --accent-soft:#fff1e7;
+    --ink:#1c2530;
+    --ink-2:#3d4956;
+    --muted:#65727f;
+    --line:#dce4ec;
+    --bg:#f6f9fc;
+    --card:#ffffff;
+    --ok:#1f9d6b;
+    --radius:14px;
+    --shadow:0 6px 22px rgba(15,76,129,.09);
+    --shadow-lg:0 14px 40px rgba(10,53,87,.16);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Helvetica Neue",Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover,a:focus{color:var(--accent)}
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+    outline:3px solid rgba(255,122,47,.55);outline-offset:2px;border-radius:6px;
+  }
+  ::selection{background:#ffe0c9;color:#7a3400}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+  h1{font-size:clamp(1.6rem,4vw,2.5rem)}
+  h2{font-size:clamp(1.3rem,2.6vw,1.85rem)}
+  h3{font-size:clamp(1.05rem,1.8vw,1.2rem)}
+  p{margin:0 0 1em}
+  .wrap{width:min(1180px,92vw);margin-inline:auto}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+  .skip:focus{left:1rem;top:1rem}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:100;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar{
+    background:linear-gradient(90deg,var(--brand-dark),var(--brand));color:#dbe9f5;
+    font-size:.8rem;padding:.42rem 0;
+  }
+  .topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+  .topbar span{display:inline-flex;align-items:center;gap:.35rem}
+  .navrow{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+  .logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.25rem;color:var(--brand-dark);letter-spacing:.02em}
+  .logo .mark{
+    width:38px;height:38px;border-radius:10px;flex:none;
+    background:linear-gradient(135deg,var(--brand),#2f7fb8);
+    color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+    box-shadow:0 4px 12px rgba(15,76,129,.28);
+  }
+  .logo small{display:block;font-weight:500;font-size:.68rem;color:var(--muted);letter-spacing:.06em}
+  nav.mainnav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0}
+  nav.mainnav a{
+    display:block;padding:.5rem .8rem;border-radius:9px;color:var(--ink-2);
+    font-size:.95rem;font-weight:600;transition:background .2s,color .2s;
+  }
+  nav.mainnav a:hover{background:var(--brand-light);color:var(--brand-dark)}
+  nav.mainnav a.active{background:var(--brand);color:#fff}
+  .burger{
+    display:none;background:var(--brand-light);border:1px solid var(--line);
+    border-radius:10px;padding:.5rem .7rem;cursor:pointer;color:var(--brand-dark);
+    font-size:.9rem;font-weight:700;
+  }
+  .head-cta{
+    background:var(--accent);color:#fff;border:0;border-radius:10px;
+    padding:.6rem 1.1rem;font-weight:700;cursor:pointer;font-size:.92rem;
+    transition:transform .18s,box-shadow .18s,background .18s;
+  }
+  .head-cta:hover{background:#f06a1d;transform:translateY(-1px);box-shadow:0 8px 18px rgba(255,122,47,.35)}
+
+  /* Hero */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:
+      radial-gradient(1100px 520px at 88% -10%,rgba(255,122,47,.45),transparent 62%),
+      linear-gradient(135deg,#0a3557 0%,#0f4c81 55%,#1d6aa5 100%);
+    padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.6rem,6vw,4.2rem);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -10% -55% -10%;height:70%;
+    background:radial-gradient(closest-side,rgba(255,255,255,.10),transparent);
+    pointer-events:none;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+  .badge-line{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem}
+  .pill{
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+    padding:.24rem .72rem;border-radius:999px;font-size:.8rem;letter-spacing:.02em;
+  }
+  .hero h1{color:#fff;margin-bottom:.5rem}
+  .hero h1 em{font-style:normal;color:#ffc79b}
+  .hero .lead{font-size:clamp(.98rem,1.6vw,1.1rem);color:#d9e8f6;max-width:38rem}
+  .hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+  .btn{
+    border-radius:11px;padding:.72rem 1.35rem;font-weight:700;font-size:.95rem;
+    cursor:pointer;border:0;transition:transform .18s,box-shadow .18s,background .18s;
+  }
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{background:#f06a1d;transform:translateY(-2px);box-shadow:0 10px 24px rgba(255,122,47,.38)}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4)}
+  .btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px)}
+  .hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+  .hero-stats b{display:block;font-size:clamp(1.35rem,3vw,1.9rem);color:#fff;letter-spacing:.01em}
+  .hero-stats span{font-size:.82rem;color:#b9d3e9}
+  .hero-card{
+    background:rgba(255,255,255,.96);color:var(--ink);border-radius:18px;
+    padding:1.25rem;box-shadow:var(--shadow-lg);
+  }
+  .hero-card h3{font-size:1rem;margin-bottom:.7rem;color:var(--brand-dark)}
+  .hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+  .hero-card li{
+    display:flex;gap:.6rem;align-items:flex-start;font-size:.9rem;color:var(--ink-2);
+    background:var(--brand-light);border-radius:10px;padding:.6rem .75rem;
+  }
+  .hero-card li b{color:var(--brand)}
+  .tick{color:var(--ok);font-weight:800}
+
+  /* Section base */
+  section{padding:clamp(2.4rem,5.5vw,4.2rem) 0}
+  .sec-head{max-width:62rem;margin-bottom:1.8rem}
+  .kicker{
+    display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+    color:var(--accent);background:var(--accent-soft);padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+  }
+  .kicker.blue{color:var(--brand);background:var(--brand-light)}
+  .sec-head p{color:var(--muted);margin:0}
+  .band{background:#fff;border-block:1px solid var(--line)}
+
+  /* Search & filter */
+  .search-panel{
+    background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:1.1rem;box-shadow:var(--shadow);max-width:56rem;
+  }
+  .search-row{display:flex;gap:.6rem;flex-wrap:wrap}
+  .search-row input[type="search"]{
+    flex:1 1 16rem;padding:.78rem 1rem;border:1px solid var(--line);border-radius:11px;
+    font-size:.98rem;color:var(--ink);background:#fbfdff;
+  }
+  .search-row button{background:var(--brand);color:#fff;border:0;border-radius:11px;padding:.78rem 1.3rem;font-weight:700;cursor:pointer}
+  .search-row button:hover{background:var(--brand-dark)}
+  .tag-filter{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.9rem}
+  .tag-filter button{
+    background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;
+    padding:.35rem .9rem;font-size:.85rem;cursor:pointer;font-weight:600;transition:.18s;
+  }
+  .tag-filter button:hover{border-color:var(--brand);color:var(--brand)}
+  .tag-filter button[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .hint{font-size:.85rem;color:var(--muted);margin-top:.7rem;min-height:1.4em}
+
+  /* Cards */
+  .grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.15rem;display:flex;flex-direction:column;gap:.6rem;position:relative;
+    transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bfd6ea}
+  .card .tag{
+    align-self:flex-start;font-size:.74rem;font-weight:800;color:var(--brand);
+    background:var(--brand-light);border-radius:6px;padding:.18rem .55rem;
+  }
+  .card h3{margin:0;font-size:1.05rem}
+  .card h3 a{color:var(--ink)}
+  .card h3 a:hover{color:var(--brand)}
+  .card p{font-size:.9rem;color:var(--muted);margin:0}
+  .card .meta{font-size:.8rem;color:#8593a1;display:flex;gap:.8rem;flex-wrap:wrap;margin-top:auto;padding-top:.4rem;border-top:1px dashed var(--line)}
+  .card.hide{display:none}
+  .empty{
+    display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:12px;
+    color:var(--muted);font-size:.92rem;background:#fff;text-align:center;
+  }
+  .empty.show{display:block}
+
+  /* Analysis two-col */
+  .split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3.5vw,2.6rem);align-items:center}
+  .figure{
+    border-radius:16px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;
+  }
+  .figure img{width:100%;aspect-ratio:16/10;object-fit:cover}
+  .figure figcaption{font-size:.8rem;color:var(--muted);padding:.6rem .8rem;border-top:1px solid var(--line);background:#fbfdff}
+  .checklist{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.6rem}
+  .checklist li{display:flex;gap:.7rem;font-size:.94rem;color:var(--ink-2)}
+  .checklist li::before{
+    content:"✓";flex:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;
+    background:var(--brand-light);color:var(--brand);font-weight:800;font-size:.78rem;margin-top:.25rem;
+  }
+
+  /* Steps */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+  .step{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;
+    position:relative;transition:transform .2s,box-shadow .2s;
+  }
+  .step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .step::before{
+    counter-increment:s;content:counter(s,decimal-leading-zero);
+    font-weight:800;font-size:1.5rem;color:var(--brand-light);
+    position:absolute;top:.5rem;right:.8rem;
+  }
+  .step h3{margin:.2rem 0 .4rem;font-size:1rem;color:var(--brand-dark)}
+  .step p{font-size:.88rem;color:var(--muted);margin:0}
+
+  /* Reviews */
+  .grid-reviews{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+  .review{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+    display:flex;flex-direction:column;gap:.7rem;transition:box-shadow .2s,transform .2s;
+  }
+  .review:hover{box-shadow:var(--shadow-lg);transform:translateY(-3px)}
+  .review .who{display:flex;align-items:center;gap:.7rem}
+  .avatar{
+    width:42px;height:42px;border-radius:50%;flex:none;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--brand),#3d8dc4);color:#fff;font-weight:800;font-size:.95rem;
+  }
+  .who b{display:block;font-size:.95rem;color:var(--ink)}
+  .who small{color:var(--muted);font-size:.8rem}
+  .review blockquote{margin:0;font-size:.93rem;color:var(--ink-2)}
+  .review-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+  .mini-btn{
+    background:#fff;border:1px solid var(--line);border-radius:999px;padding:.34rem .85rem;
+    font-size:.83rem;cursor:pointer;color:var(--ink-2);font-weight:600;transition:.18s;display:inline-flex;align-items:center;gap:.32rem;
+  }
+  .mini-btn:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-light)}
+  .mini-btn.liked{background:#fff0ef;border-color:#ffb3ad;color:#d9412f}
+  .mini-btn.saved{background:var(--accent-soft);border-color:#ffc79b;color:#b8531a}
+  .mini-btn[aria-expanded="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .review-extra{display:none;font-size:.88rem;color:var(--muted);border-left:3px solid var(--brand-light);padding-left:.8rem}
+  .review-extra.open{display:block}
+
+  /* FAQ */
+  .faq{display:grid;gap:.7rem;max-width:60rem}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .faq-item button{
+    width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+    font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-item button:hover{background:#fbfdff;color:var(--brand)}
+  .faq-item .plus{color:var(--brand);font-weight:800;font-size:1.15rem;transition:transform .2s;flex:none}
+  .faq-item.open .plus{transform:rotate(45deg)}
+  .faq-answer{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.92rem}
+  .faq-item.open .faq-answer{display:block}
+
+  /* CTA band */
+  .cta{
+    background:linear-gradient(120deg,var(--brand-dark),var(--brand) 60%,#2f7fb8);
+    color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);
+    display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+  }
+  .cta h2{color:#fff;margin-bottom:.5rem}
+  .cta p{color:#cfe1f1;margin:0}
+  .cta-form{background:rgba(255,255,255,.94);border-radius:14px;padding:1.1rem;display:grid;gap:.6rem}
+  .cta-form input{
+    padding:.7rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.94rem;width:100%;background:#fff;
+  }
+  .cta-form button{background:var(--accent);color:#fff;border:0;border-radius:10px;padding:.72rem;font-weight:700;cursor:pointer}
+  .cta-form button:hover{background:#f06a1d}
+  .cta-form .msg{font-size:.83rem;color:var(--ok);min-height:1.2em;font-weight:600}
+
+  /* Footer */
+  footer.site{background:#0c2b45;color:#a9c3d8;padding:2.6rem 0 1.4rem;font-size:.9rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+  footer.site h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+  footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+  footer.site a{color:#a9c3d8}
+  footer.site a:hover{color:#ffc79b}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7f9fba}
+
+  /* Toast & modal & to-top */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--brand-dark);color:#fff;padding:.7rem 1.15rem;border-radius:999px;
+    font-size:.9rem;font-weight:600;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+    transition:opacity .25s,transform .25s;z-index:300;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(10,36,58,.55);display:none;
+    place-items:center;z-index:400;padding:1rem;
+  }
+  .modal-mask.show{display:grid}
+  .modal{
+    background:#fff;border-radius:16px;padding:1.5rem;max-width:30rem;width:100%;
+    box-shadow:var(--shadow-lg);position:relative;
+  }
+  .modal h3{margin-bottom:.5rem;color:var(--brand-dark)}
+  .modal p{font-size:.92rem;color:var(--ink-2)}
+  .modal .close{
+    position:absolute;top:.7rem;right:.8rem;background:var(--brand-light);border:0;
+    width:32px;height:32px;border-radius:50%;cursor:pointer;color:var(--brand-dark);font-weight:800;
+  }
+  #toTop{
+    position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+    box-shadow:var(--shadow-lg);display:none;place-items:center;z-index:250;transition:.2s;
+  }
+  #toTop.show{display:grid}
+  #toTop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .grid-cards{grid-template-columns:repeat(2,1fr)}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .hero-grid{grid-template-columns:1fr}
+    .split{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .cta{grid-template-columns:1fr}
+  }
+  @media (max-width:768px){
+    .burger{display:inline-flex;align-items:center;gap:.4rem}
+    .navrow{flex-wrap:wrap}
+    nav.mainnav{flex:1 1 100%;display:none;order:3}
+    nav.mainnav.open{display:block}
+    nav.mainnav ul{flex-direction:column;gap:.15rem;padding-top:.4rem;border-top:1px solid var(--line)}
+    nav.mainnav a{padding:.7rem .8rem}
+    .head-cta{font-size:.85rem;padding:.5rem .85rem}
+    .grid-reviews{grid-template-columns:1fr}
+    .hero-stats{gap:1.1rem}
+  }
+  @media (max-width:560px){
+    .grid-cards{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .logo small{display:none}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="topbar">
+    <div class="wrap">
+      <span>📅 2026年12月3日 · 今日新增供求信息 12,860 条</span>
+      <span>📞 服务热线 400-880-8888 · 工作日 9:00-18:00</span>
+    </div>
+  </div>
+  <div class="wrap navrow">
+    <div class="logo">
+      <span class="mark" aria-hidden="true">88</span>
+      <span>免费88免费b2b网站<small>FREE B2B TRADE PLATFORM</small></span>
+    </div>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav">☰ 菜单</button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#home" class="active">首页</a></li>
+        <li><a href="#search">找商机</a></li>
+        <li><a href="#advantage">平台解析</a></li>
+        <li><a href="#steps">发布流程</a></li>
+        <li><a href="#voices">商户点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="head-cta" id="openPost">免费发布信息</button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="badge-line">
+          <span class="pill">免费注册</span>
+          <span class="pill">免费发布供求</span>
+          <span class="pill">企业黄页直达</span>
+          <span class="pill">全国买家资源</span>
+        </div>
+        <h1>免费88免费b2b网站，让中小企业<em>零成本</em>找到真实生意</h1>
+        <p class="lead">免费88免费b2b网站是一个专注国内中小企业的免费B2B信息发布平台。无论是机械设备、五金建材、农林牧渔、食品饮料，还是服装家纺、电子电器、物流服务，商户都能在这里免费发布产品供应与采购需求，被全国买家直接检索到。平台坚持"信息透明、免费开放、快速对接"的原则，帮助工厂、贸易商、批发商与个体经营者用更低的成本打开线上销路。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#search">立即找商机</a>
+          <a class="btn btn-ghost" href="#steps">查看发布流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>86万+</b><span>累计企业入驻</span></div>
+          <div><b>320万+</b><span>在架供求信息</span></div>
+          <div><b>2,800+</b><span>细分行业分类</span></div>
+          <div><b>0 元</b><span>基础发布费用</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="平台核心亮点">
+        <h3>今天在免费88可以做这些事</h3>
+        <ul>
+          <li><span class="tick">✓</span><span>注册企业账号，创建属于自己的<b>免费B2B企业黄页</b></span></li>
+          <li><span class="tick">✓</span><span>一次录入产品信息，同步展示在多个行业频道</span></li>
+          <li><span class="tick">✓</span><span>查看采购商发布的求购线索，直接留言对接</span></li>
+          <li><span class="tick">✓</span><span>使用关键词搜索与标签筛选，快速找到目标品类</span></li>
+          <li><span class="tick">✓</span><span>收藏感兴趣的买家与同行，形成自己的商机清单</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="search" class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker blue">找商机</span>
+        <h2>免费发布供求信息的搜索入口</h2>
+        <p>输入关键词即可筛选当前在架的供应与采购信息。下面的标签可快速切换行业频道，点击后列表会即时刷新。</p>
+      </div>
+
+      <div class="search-panel">
+        <div class="search-row">
+          <label for="kw" class="skip">搜索供求信息关键词</label>
+          <input type="search" id="kw" placeholder="例如：五金配件、包装机、冻品批发、物流专线" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="tag-filter" id="tagFilter" role="group" aria-label="行业标签筛选">
+          <button type="button" data-tag="all" aria-pressed="true">全部</button>
+          <button type="button" data-tag="机械" aria-pressed="false">机械设备</button>
+          <button type="button" data-tag="建材" aria-pressed="false">五金建材</button>
+          <button type="button" data-tag="食品" aria-pressed="false">食品饮料</button>
+          <button type="button" data-tag="轻工" aria-pressed="false">服装轻工</button>
+          <button type="button" data-tag="物流" aria-pressed="false">物流服务</button>
+        </div>
+        <p class="hint" id="hint" aria-live="polite">共展示 6 条示例信息，覆盖机械设备、五金建材、食品饮料、服装轻工与物流服务五大频道。</p>
+      </div>
+
+      <div class="grid-cards" id="cardList" style="margin-top:1.4rem;">
+        <article class="card" data-tag="机械">
+          <span class="tag">机械设备</span>
+          <h3><a href="#search">全自动螺丝包装机 供应 · 可定制产能</a></h3>
+          <p>支持单颗至多颗混合计数包装，适用于五金件、电子元件、文具配件，现货与定制周期同步报价，厂价直供。</p>
+          <div class="meta"><span>浙江宁波</span><span>求购对接 128 次</span><span>30 天有效</span></div>
+        </article>
+        <article class="card" data-tag="建材">
+          <span class="tag">五金建材</span>
+          <h3><a href="#search">求购热镀锌方管 40×80 · 长期合作</a></h3>
+          <p>采购商需要每月稳定供货 200 吨，要求提供材质证明与出厂检测报告，支持到厂验货与账期协商。</p>
+          <div class="meta"><span>江苏无锡</span><span>已联系商户 46 家</span><span>长期有效</span></div>
+        </article>
+        <article class="card" data-tag="食品">
+          <span class="tag">食品饮料</span>
+          <h3><a href="#search">速冻蔬菜批发 自有冷链仓直发</a></h3>
+          <p>青豆、玉米粒、西兰花等品类全年供货，提供规格分拣与定制包装，面向餐饮连锁、食堂与区域经销商。</p>
+          <div class="meta"><span>山东潍坊</span><span>月供货量 600 吨</span><span>15 天有效</span></div>
+        </article>
+        <article class="card" data-tag="轻工">
+          <span class="tag">服装轻工</span>
+          <h3><a href="#search">纯棉卫衣源头工厂 支持小单快反</a></h3>
+          <p>针织卫衣、抓绒外套代工，50 件起订，提供打样、印花刺绣与吊牌包装服务，适合电商品牌与团购渠道。</p>
+          <div class="meta"><span>广东东莞</span><span>打样 3 天出货</span><span>45 天有效</span></div>
+        </article>
+        <article class="card" data-tag="物流">
+          <span class="tag">物流服务</span>
+          <h3><a href="#search">华东至西南零担专线 天天发车</a></h3>
+          <p>覆盖江浙沪到川渝云贵，提供木架加固、保价运输与到货回单，支持大件与仓到仓配送，报价透明。</p>
+          <div class="meta"><span>上海嘉定</span><span>日均发车 6 班</span><span>长期有效</span></div>
+        </article>
+        <article class="card" data-tag="机械">
+          <span class="tag">机械设备</span>
+          <h3><a href="#search">小型不锈钢泵 求购 · 年采购量 5000 台</a></h3>
+          <p>需要符合标准接口尺寸的卫生级不锈钢泵，用于食品液体输送，要求提供样机测试与售后备件供应。</p>
+          <div class="meta"><span>河南郑州</span><span>优先对接工厂</span><span>20 天有效</span></div>
+        </article>
+      </div>
+      <div class="empty" id="emptyTip">没有找到匹配的信息，请更换关键词或点击"全部"查看所有频道。</div>
+    </div>
+  </section>
+
+  <section id="advantage">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">平台解析</span>
+        <h2>为什么中小企业愿意把生意搬到免费B2B信息发布平台</h2>
+        <p>线上获客的关键不是渠道越多越好，而是渠道里有没有真实的买家。免费88免费b2b网站围绕"真实采购需求"构建内容，把流量留给最容易转化的商机。</p>
+      </div>
+
+      <div class="split">
+        <div>
+          <h3>一、把"曝光"换成"被找到"</h3>
+          <p>很多商户最初尝试自建店铺，却发现没有搜索流量就无人问津。在免费B2B信息发布平台上，买家的行为往往是从一个明确的关键词开始：想找包装机就搜包装机，想采购方管就搜方管规格。免费88免费b2b网站把产品标题、类目、产地、规格等字段结构化，让买家在搜索框里输入需求时，你的信息能够第一时间出现。对企业来说，这比广撒网的展示广告更省预算，也更容易沉淀长期线索。</p>
+          <h3>二、免费政策降低试错门槛</h3>
+          <p>平台的基础注册、企业黄页创建、供求信息发布全部免费开放。一个新注册的贸易商，可以先发布三到五条主营产品，观察一周的浏览与询盘数据，再据此调整标题写法与价格表述。这样的试错成本几乎为零，对刚起步的小微企业尤为重要。需要更高展示位或更精细数据看板时，可以再按需选择增值服务，而不是一开始就被年费拦住。</p>
+          <h3>三、买卖双方信息对称</h3>
+          <p>每一条供求信息都标注所在地、行业、有效期与联系方式，采购商发布求购时同样需要说明规格、数量与结算方式。信息越具体，无效沟通就越少。免费88免费b2b网站鼓励商户在描述中写清适用户、最小起订量、发货周期与是否支持打样，这些细节往往比一句"价格面议"更容易赢得信任。</p>
+          <ul class="checklist">
+            <li>覆盖 2800 个细分行业分类，从工业品到消费品都有对应频道</li>
+            <li>信息发布后支持编辑标题与价格，随季节与行情灵活调整</li>
+            <li>买家留言与电话咨询分开呈现，商户可按优先级安排跟进</li>
+            <li>提供同城与区域筛选，方便就近采购、就近配送</li>
+          </ul>
+        </div>
+        <figure class="figure">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=70" alt="中小企业在免费88免费b2b网站发布供求信息并查看买家询盘的工作场景" loading="lazy" width="1200" height="750">
+          <figcaption>商户在后台查看当日询盘与浏览量，是免费88免费b2b网站常见的日常使用场景。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="steps">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker blue">发布流程</span>
+        <h2>四步完成免费信息发布，当天即可被搜到</h2>
+        <p>从注册到收到第一条询盘，通常只需要半天时间。以下是平台建议的标准流程。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>注册并认证企业</h3>
+          <p>使用手机号注册账号，填写企业名称、主营范围与所在地区。完成基础认证后可获得企业黄页标识，采购商在浏览时会看到认证标签。</p>
+        </article>
+        <article class="step">
+          <h3>选择行业与类目</h3>
+          <p>在机械、建材、食品、轻工、物流等大类下选择最贴近产品的细分分类。类目越准确，被目标买家搜到的概率越高。</p>
+        </article>
+        <article class="step">
+          <h3>填写供求信息</h3>
+          <p>写清产品名称、规格参数、起订量、发货地与联系方式，上传一到三张实物图。描述中避免使用"最好""最低价"等绝对化用语。</p>
+        </article>
+        <article class="step">
+          <h3>跟踪询盘并更新</h3>
+          <p>信息发布后可随时编辑。行情变化或库存调整时及时更新，保持信息有效性，能显著提升在搜索结果中的排序表现。</p>
+        </article>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--muted);font-size:.94rem;">温馨提示：同一条商品重复发布会被系统合并，建议以"品类 + 规格 + 产地"为核心重组标题，用差异化内容覆盖更多搜索词，而不必依靠重复铺量。</p>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">商户点评</span>
+        <h2>来自免费88商户的真实使用反馈</h2>
+        <p>不同规模、不同品类的商户使用方式各有侧重。以下点评来自平台商户的公开分享，可点赞、收藏或展开查看完整内容。</p>
+      </div>
+
+      <div class="grid-reviews" id="reviewList">
+        <article class="review">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <span><b>陈经理</b><small>宁波·包装机械工厂</small></span>
+          </div>
+          <blockquote>我们厂做了十二年螺丝包装机，过去主要靠老客户转介绍。去年在免费88免费b2b网站发布了几条供应信息，第三周就接到江西一家五金厂的询盘。它的好处是采购商目标很明确，来了基本就问产能和价格，沟通成本低很多。</blockquote>
+          <div class="review-extra">补充：我们后来把标题从"包装机"改成"全自动螺丝包装机 单颗多颗计数 可定制"，一周内的浏览量提升了大约四成。建议同行把规格写进标题里，比笼统的行业词管用。</div>
+          <div class="review-actions">
+            <button class="mini-btn like" type="button" data-count="128">👍 有用 <span class="num">128</span></button>
+            <button class="mini-btn save" type="button">🔖 收藏</button>
+            <button class="mini-btn more" type="button" aria-expanded="false">展开全文</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">李</span>
+            <span><b>李女士</b><small>潍坊·速冻食品贸易</small></span>
+          </div>
+          <blockquote>冻品批发最怕问的人多、成交的人少。这个平台能按地区筛，我们能优先对接本地餐饮与食堂采购，冷链配送半径没那么远。发布是免费的，对我们这种季节性很强的品类很友好，旺季提前铺信息就行。</blockquote>
+          <div class="review-extra">补充：每年十月份我们会提前更新供应信息，把青豆、玉米粒、西兰花的规格分开写，效果比合成一条好。旺季一个月接到二十多条有效询盘。</div>
+          <div class="review-actions">
+            <button class="mini-btn like" type="button" data-count="96">👍 有用 <span class="num">96</span></button>
+            <button class="mini-btn save" type="button">🔖 收藏</button>
+            <button class="mini-btn more" type="button" aria-expanded="false">展开全文</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">王</span>
+            <span><b>王工</b><small>无锡·金属材料贸易</small></span>
+          </div>
+          <blockquote>我们作为采购方也在上面发求购。热镀锌方管的规格写清楚之后，来联系的供应商明显更专业，会主动问标准和数量。以前在群里问，十条消息里有八条都是无关的。</blockquote>
+          <div class="review-extra">补充：建议采购方发布求购时把结算方式、验收标准和到货地都写上，能过滤掉不少中间商反复转手的情况。</div>
+          <div class="review-actions">
+            <button class="mini-btn like" type="button" data-count="74">👍 有用 <span class="num">74</span></button>
+            <button class="mini-btn save" type="button">🔖 收藏</button>
+            <button class="mini-btn more" type="button" aria-expanded="false">展开全文</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">周</span>
+            <span><b>周老板</b><small>东莞·服装代工厂</small></span>
+          </div>
+          <blockquote>小单快反是我们主打的卖点，所以在免费B2B信息发布平台上的描述里，我把"50件起订""3天打样"直接写在标题上。这样来问的客户基本都接受小单，不至于白聊半天。</blockquote>
+          <div class="review-extra">补充：免费黄页对我们这种新工厂很关键，客户搜到企业名称时能看到主营范围和历史信息，信任感比直接加微信强不少。</div>
+          <div class="review-actions">
+            <button class="mini-btn like" type="button" data-count="61">👍 有用 <span class="num">61</span></button>
+            <button class="mini-btn save" type="button">🔖 收藏</button>
+            <button class="mini-btn more" type="button" aria-expanded="false">展开全文</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker blue">常见问题</span>
+        <h2>关于免费88免费b2b网站的问答</h2>
+        <p>点击问题标题可展开答案，帮助新商户快速上手。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">发布供求信息真的完全免费吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-answer">是的。在免费88免费b2b网站注册账号、创建企业黄页、发布供应或求购信息均不收取基础费用。平台仅对置顶展示、数据导出、专属客服等增值服务按需收费，商户可自行选择是否开通，不影响基础功能使用。</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">个人或个体户可以入驻吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-answer">可以。个体工商户、家庭作坊、带货主播与线下门店均可注册。完成手机号验证后即可发布信息，补充营业执照可提升认证等级，在搜索结果中显示认证标识，便于采购商判断。</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">一条信息能发布多少条，有效期多久？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-answer">基础账号可同时发布多条供应与求购信息，单条信息的展示有效期一般为 30 天，到期后可一键续期。长期稳定的采购或供货需求可标记为长期有效，系统会定期提示商户确认信息是否仍然适用。</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">如何提高信息被搜到的机会？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-answer">建议做到三点：一是选择准确的细分行业分类；二是标题包含品类名称与关键规格，例如"热镀锌方管 40×80"；三是描述中补充起订量、发货地、交期与联系方式。保持信息有效期，不做重复铺量。</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">遇到虚假信息或恶意询价怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-answer">每条信息页均提供举报入口，可选择虚假报价、重复信息、联系方式无效、涉嫌欺诈等类别。平台会在收到举报后核验并下架违规内容。建议商户在交易前核实对方企业信息，坚持"先验货、后付款"或使用对公结算。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>现在就开始免费推广你的产品</h2>
+          <p>留下常用联系方式，平台工作人员会在一个工作日内协助你完成企业黄页创建与首条供求信息发布，全程免费，无需下载软件。</p>
+        </div>
+        <form class="cta-form" id="joinForm" novalidate>
+          <label for="phone" class="skip">联系电话</label>
+          <input type="tel" id="phone" placeholder="请输入手机号或座机号码" inputmode="tel">
+          <label for="industry" class="skip">主营行业</label>
+          <input type="text" id="industry" placeholder="主营行业，如：机械配件 / 建材批发">
+          <button type="submit">提交开通申请</button>
+          <p class="msg" id="formMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>免费88免费b2b网站</h3>
+        <p style="margin:0;font-size:.88rem;color:#8fb0c9;">专注国内中小企业线上获客的免费B2B信息发布平台，提供免费企业黄页、供求信息发布、行业分类检索与买家资源对接服务。让每一次询盘都来自真实的采购需求。</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#home">平台首页</a></li>
+          <li><a href="#search">找商机 · 供求信息</a></li>
+          <li><a href="#steps">免费发布流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门频道</h3>
+        <ul>
+          <li><a href="#search">机械设备供应</a></li>
+          <li><a href="#search">五金建材采购</a></li>
+          <li><a href="#search">食品饮料批发</a></li>
+          <li><a href="#search">物流专线服务</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与支持</h3>
+        <ul>
+          <li>服务热线：400-880-8888</li>
+          <li>工作时间：周一至周六 9:00-18:00</li>
+          <li>邮箱：service@example-b2b.cn</li>
+          <li><a href="#join">免费开通企业黄页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 免费88免费b2b网站 · 免费B2B信息发布平台 版权所有</span>
+      <span>信息均由商户自行发布，交易前请自行核实企业资质</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">免费发布信息入口</h3>
+    <p id="modalBody">你可以在免费88免费b2b网站免费注册企业账号，创建企业黄页并发布供求信息。首条信息提交后通常会在 2 小时内完成审核并展示在对应行业频道。</p>
+    <p style="font-size:.86rem;color:var(--muted);">若当前为演示环境，可复制页面链接分享给同事一起查看。</p>
+    <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var mainnav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainnav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainnav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 导航当前项高亮 */
+  var navLinks = Array.prototype.slice.call(mainnav.querySelectorAll('a'));
+  navLinks.forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索与标签筛选 ---------- */
+  var kw = document.getElementById('kw');
+  var searchBtn = document.getElementById('searchBtn');
+  var tagFilter = document.getElementById('tagFilter');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var hint = document.getElementById('hint');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = kw.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = card.textContent.toLowerCase();
+      var tagOk = (currentTag === 'all') || (tag === currentTag);
+      var kwOk = (q === '') || (text.indexOf(q) > -1);
+      var show = tagOk && kwOk;
+      card.classList.toggle('hide', !show);
+      if(show) visible++;
+    });
+    if(visible === 0){
+      emptyTip.classList.add('show');
+      hint.textContent = '未匹配到相关信息，请更换关键词或切换其它频道。';
+    }else{
+      emptyTip.classList.remove('show');
+      hint.textContent = '当前匹配到 ' + visible + ' 条相关信息' + (q ? '（关键词："' + kw.value.trim() + '"）' : '') + '，点击卡片标题可查看详情。';
+    }
+  }
+
+  tagFilter.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    Array.prototype.forEach.call(tagFilter.querySelectorAll('button'), function(b){
+      b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+    });
+    currentTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    toast('已按关键词筛选供求信息');
+  });
+  kw.addEventListener('input', applyFilter);
+  kw.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* ---------- 点赞 / 收藏 / 展开评论 ---------- */
+  document.getElementById('reviewList').addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var num = likeBtn.querySelector('.num');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+      var liked = likeBtn.classList.toggle('liked');
+      num.textContent = liked ? (base + 1) : base;
+      toast(liked ? '感谢反馈，已标记为有用' : '已取消标记');
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.innerHTML = saved ? '🔖 已收藏' : '🔖 收藏';
+      toast(saved ? '已加入你的商户点评收藏' : '已取消收藏');
+      return;
+    }
+    var moreBtn = e.target.closest('.more');
+    if(moreBtn){
+      var article = moreBtn.closest('.review');
+      var extra = article.querySelector('.review-extra');
+      var open = extra.classList.toggle('open');
+      moreBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      moreBtn.textContent = open ? '收起全文' : '展开全文';
+      return;
+    }
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    var item = btn.closest('.faq-item');
+    var open = item.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* ---------- 表单提交反馈 ---------- */
+  var joinForm = document.getElementById('joinForm');
+  var phone = document.getElementById('phone');
+  var industry = document.getElementById('industry');
+  var formMsg = document.getElementById('formMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var p = phone.value.trim();
+    var ind = industry.value.trim();
+    if(!/^[0-9+\-\s]{7,20}$/.test(p)){
+      formMsg.style.color = '#d9412f';
+      formMsg.textContent = '请输入正确的手机号或座机号码。';
+      phone.focus();
+      return;
+    }
+    if(ind.length < 2){
+      formMsg.style.color = '#d9412f';
+      formMsg.textContent = '请填写你的主营行业，便于分配对应频道。';
+      industry.focus();
+      return;
+    }
+    formMsg.style.color = '#1f9d6b';
+    formMsg.textContent = '提交成功，平台工作人员将在 1 个工作日内与你联系。';
+    joinForm.reset();
+    toast('开通申请已提交');
+  });
+
+  /* ---------- 弹窗：发布入口 / 复制链接 ---------- */
+  var mask = document.getElementById('modalMask');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    document.getElementById('modalTitle').textContent = title;
+    modalBody.textContent = body;
+    mask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('openPost').addEventListener('click', function(){
+    openModal('免费发布信息入口', '你可以在免费88免费b2b网站免费注册企业账号，创建企业黄页并发布供求信息。首条信息提交后通常会在 2 小时内完成审核并展示在对应行业频道。');
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) closeModal();
+  });
+
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('本页链接已复制，可分享给同事查看'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url); done();
+      });
+    }else{
+      fallbackCopy(url); done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(err){}
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.example-b2b.cn/#website",
+      "name":"免费88免费b2b网站",
+      "alternateName":"免费88商贸网",
+      "url":"https://www.example-b2b.cn/",
+      "description":"免费88免费b2b网站是免费信息发布找商机平台，提供免费B2B企业黄页、供求信息发布与产品推广服务。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.example-b2b.cn/search?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.example-b2b.cn/#org",
+      "name":"免费88免费b2b网站",
+      "url":"https://www.example-b2b.cn/",
+      "description":"专注国内中小企业的免费B2B信息发布平台，覆盖机械设备、五金建材、食品饮料、服装轻工与物流服务等频道。",
+      "contactPoint":{
+        "@type":"ContactPoint",
+        "telephone":"400-880-8888",
+        "contactType":"customer service",
+        "availableLanguage":"zh-CN",
+        "areaServed":"CN"
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"发布供求信息真的完全免费吗？",
+          "acceptedAnswer":{
+            "@type":"Answer",
+            "text":"在免费88免费b2b网站注册账号、创建企业黄页、发布供应或求购信息均不收取基础费用，平台仅对置顶展示等增值服务按需收费。"
+          }
+        },
+        {
+          "@type":"Question",
+          "name":"个人或个体户可以入驻吗？",
+          "acceptedAnswer":{
+            "@type":"Answer",
+            "text":"可以。个体工商户、家庭作坊与线下门店均可注册，完成手机号验证即可发布信息，补充营业执照可提升认证等级。"
+          }
+        },
+        {
+          "@type":"Question",
+          "name":"如何提高信息被搜到的机会？",
+          "acceptedAnswer":{
+            "@type":"Answer",
+            "text":"选择准确的细分行业分类，标题包含品类名称与关键规格，描述中补充起订量、发货地、交期与联系方式，并保持信息有效期。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
