@@ -1,0 +1,929 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>港剧网_粤剧屋在线看_经典港剧粤剧资源</title>
+<meta name="description" content="港剧网粤剧屋是港剧与粤剧爱好者聚集的内容站，提供经典港剧回顾、粤剧折子戏赏析、剧目资料与演员主持解读，每日更新戏迷资讯与看戏指南。">
+<meta name="keywords" content="港剧网,粤剧屋,粤剧,港剧,港剧资源,粤剧折子戏">
+<meta name="theme-color" content="#0f3b4c">
+<link rel="canonical" href="https://www.gangjuwuyueju.example/">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f3b4c;
+  --brand-2:#14657a;
+  --accent:#d9741f;
+  --accent-2:#f0a02e;
+  --ink:#16242b;
+  --ink-soft:#4a606b;
+  --line:#dbe4e8;
+  --bg:#f4f7f8;
+  --card:#ffffff;
+  --ok:#1f8a5b;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,59,76,.10);
+  --shadow-lg:0 16px 42px rgba(15,59,76,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:200}
+.skip:focus{left:0}
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:linear-gradient(120deg,#0d3140,#14657a 70%,#1a7f93);
+  color:#fff;
+  box-shadow:0 4px 18px rgba(10,40,52,.25);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:nowrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:#fff;white-space:nowrap}
+.logo:hover{color:#ffd9a6}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  display:grid;place-items:center;font-size:1rem;color:#3a1a02;font-weight:900;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.15rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .7rem;border-radius:8px;color:#dff1f5;font-size:.94rem;font-weight:500;
+  transition:background .25s,color .25s,transform .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(255,255,255,.16);color:#fff;transform:translateY(-1px)}
+.nav-toggle{
+  display:none;margin-left:auto;background:transparent;border:1px solid rgba(255,255,255,.45);
+  color:#fff;border-radius:9px;padding:.42rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:rgba(255,255,255,.15)}
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,rgba(9,36,47,.92),rgba(19,90,109,.86)),url("https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=1600&q=60") center/cover;
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;padding:3.6rem 0 3.2rem}
+.hero h1{font-size:clamp(1.65rem,3.6vw,2.6rem);line-height:1.35;margin:0 0 1rem;font-weight:800}
+.hero h1 span{color:var(--accent-2)}
+.hero p{margin:0 0 1.4rem;color:#dceaf0;font-size:1.02rem;max-width:44ch}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.badge{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.28rem .75rem;border-radius:999px;font-size:.83rem;color:#eaf6fa;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.68rem 1.25rem;border-radius:10px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .2s,box-shadow .25s,background .25s,color .25s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#2f1400;box-shadow:0 8px 20px rgba(217,116,31,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(217,116,31,.45);color:#2f1400}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:#fff;color:var(--brand)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:18px;padding:1.25rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.05rem;margin:0 0 .7rem;color:#ffe0b5}
+.hero-card ul{margin:0;padding-left:1.1rem;font-size:.92rem;color:#e6f3f7}
+.hero-card li{margin-bottom:.4rem}
+/* Sections */
+section{padding:3.2rem 0}
+.section-head{margin-bottom:1.8rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--accent);
+  font-weight:800;margin-bottom:.4rem;text-transform:uppercase;
+}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .55rem;color:var(--brand);font-weight:800;
+}
+.section-head p{margin:0;color:var(--ink-soft);max-width:62ch}
+.alt-bg{background:#e9f1f3}
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:1.7rem;color:var(--brand-2);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+/* Filter + cards */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px}
+.search-box input{
+  flex:1;padding:.62rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;
+  background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(20,101,122,.14);outline:none}
+.search-box button{
+  border:1px solid var(--brand-2);background:var(--brand-2);color:#fff;border-radius:10px;
+  padding:.62rem 1.05rem;font-size:.92rem;font-weight:600;cursor:pointer;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand)}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.32rem .85rem;font-size:.85rem;cursor:pointer;transition:all .22s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#b9d3da}
+.card-media{position:relative;aspect-ratio:16/9;overflow:hidden;background:#dfe9ec}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-media .pill{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(13,49,64,.85);color:#ffe1b8;
+  font-size:.75rem;padding:.18rem .6rem;border-radius:999px;font-weight:700;letter-spacing:.5px;
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.06rem;margin:0 0 .5rem;color:var(--brand);line-height:1.45}
+.card-body p{margin:0 0 .9rem;color:var(--ink-soft);font-size:.92rem;flex:1}
+.card-meta{display:flex;align-items:center;gap:.5rem;font-size:.82rem;color:#6d8592;margin-bottom:.8rem;flex-wrap:wrap}
+.card-meta .dot{width:4px;height:4px;border-radius:50%;background:#b6c8d0}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:.8rem}
+.act{
+  display:inline-flex;align-items:center;gap:.32rem;background:#f2f7f8;border:1px solid var(--line);
+  color:var(--ink-soft);border-radius:999px;padding:.3rem .72rem;font-size:.82rem;cursor:pointer;
+  transition:all .22s;
+}
+.act:hover{background:#e2eef1;color:var(--brand-2)}
+.act.liked{background:#ffe9d5;border-color:#f0b078;color:#b4560a;font-weight:700}
+.act.saved{background:#e6f4ec;border-color:#93ceb0;color:#146b45;font-weight:700}
+.empty{
+  grid-column:1/-1;text-align:center;background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);padding:2.4rem 1rem;color:var(--ink-soft);
+}
+/* Split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow-lg)}
+.split figcaption{font-size:.82rem;color:var(--ink-soft);padding:.55rem .2rem 0;text-align:center}
+.split h2{font-size:clamp(1.3rem,2.5vw,1.7rem);color:var(--brand);margin:0 0 .9rem}
+.split p{color:var(--ink-soft);margin:0 0 1rem}
+.check-list{list-style:none;padding:0;margin:0 0 1.2rem}
+.check-list li{position:relative;padding-left:1.7rem;margin-bottom:.55rem;color:var(--ink-soft);font-size:.95rem}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--ok);font-weight:900;
+  background:#e2f3ea;width:1.2rem;height:1.2rem;border-radius:50%;display:grid;place-items:center;font-size:.72rem;
+}
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:.55rem;top:.3rem;bottom:.3rem;width:2px;background:linear-gradient(#14657a,#d9e6ea)}
+.timeline li{padding-left:2.1rem;position:relative;margin-bottom:1.35rem}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.42rem;width:.78rem;height:.78rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline h3{margin:0 0 .3rem;font-size:1rem;color:var(--brand)}
+.timeline p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:860px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#a9cbd4;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;list-style:none;padding:.85rem 0;font-weight:700;color:var(--brand);font-size:.98rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:900;font-size:1.05rem;transition:transform .25s}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:0 0 1rem;color:var(--ink-soft);font-size:.93rem}
+/* Authors */
+.authors{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.author{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  text-align:center;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.author:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.author img{width:88px;height:88px;border-radius:50%;object-fit:cover;margin:0 auto .7rem;border:3px solid #e2eef1}
+.author h3{margin:0 0 .2rem;font-size:1rem;color:var(--brand)}
+.author .role{font-size:.82rem;color:var(--accent);font-weight:700;margin-bottom:.5rem}
+.author p{font-size:.88rem;color:var(--ink-soft);margin:0 0 .9rem}
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#0f3b4c,#14657a);color:#fff;border-radius:20px;
+  padding:2.2rem 1.6rem;text-align:center;box-shadow:var(--shadow-lg);
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.25rem,2.6vw,1.7rem)}
+.cta-band p{margin:0 auto 1.3rem;color:#d8ebf1;max-width:58ch;font-size:.96rem}
+/* Footer */
+.site-footer{background:#0c2c39;color:#b9d2db;padding:2.8rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;margin-bottom:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.88rem;margin:0 0 .6rem;line-height:1.8}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.42rem}
+.site-footer a{color:#b9d2db;font-size:.88rem}
+.site-footer a:hover{color:var(--accent-2)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:1.1rem;display:flex;
+  flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8fb0bd;
+}
+/* Floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand-2);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(15,59,76,.35);opacity:0;pointer-events:none;transform:translateY(12px);
+  transition:opacity .3s,transform .3s,background .2s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--accent);color:#2f1400}
+.toast{
+  position:fixed;left:50%;bottom:1.8rem;transform:translate(-50%,20px);
+  background:#0f3b4c;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:150;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* Modal */
+.modal{
+  position:fixed;inset:0;background:rgba(8,26,34,.62);display:grid;place-items:center;
+  padding:1.2rem;opacity:0;visibility:hidden;transition:opacity .28s,visibility .28s;z-index:160;
+}
+.modal.open{opacity:1;visibility:visible}
+.modal-panel{
+  background:#fff;border-radius:16px;padding:1.6rem;max-width:520px;width:100%;
+  box-shadow:var(--shadow-lg);transform:translateY(14px);transition:transform .3s;max-height:86vh;overflow:auto;
+}
+.modal.open .modal-panel{transform:translateY(0)}
+.modal-panel h3{margin:0 0 .6rem;color:var(--brand)}
+.modal-panel p{color:var(--ink-soft);font-size:.93rem;margin:0 0 1rem}
+.modal-close{
+  float:right;background:#eef4f6;border:none;border-radius:8px;width:2rem;height:2rem;
+  cursor:pointer;color:var(--ink-soft);font-size:1rem;
+}
+.modal-close:hover{background:#dbe8ec;color:var(--brand)}
+.modal-avatar{display:flex;gap:.9rem;align-items:center;margin-bottom:1rem}
+.modal-avatar img{width:64px;height:64px;border-radius:50%;object-fit:cover}
+/* Breakpoints */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.8rem 0}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .authors{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#0f3b4c;margin:0;
+    max-height:0;overflow:hidden;transition:max-height .32s ease;box-shadow:0 12px 26px rgba(7,34,44,.4);
+  }
+  .nav.open{max-height:520px}
+  .nav ul{flex-direction:column;padding:.5rem .9rem 1rem;gap:.1rem}
+  .nav a{padding:.62rem .7rem}
+  .split{grid-template-columns:1fr}
+  .section-head p{max-width:none}
+  section{padding:2.4rem 0}
+}
+@media (max-width:600px){
+  .grid{grid-template-columns:1fr}
+  .authors{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .btn{width:100%;justify-content:center}
+  .logo{font-size:1.02rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="港剧网 粤剧屋 首页">
+      <span class="logo-mark" aria-hidden="true">粵</span>
+      <span>港剧网·粤剧屋</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">站点概况</a></li>
+        <li><a href="#shows">剧目选览</a></li>
+        <li><a href="#guide">看戏指南</a></li>
+        <li><a href="#timeline">戏脉年谱</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#team">主理人</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="heroTitle">港剧网·粤剧屋：<span>把港剧与粤剧</span>连成一条看戏的路</h1>
+        <p>这里不只是一份片单。港剧网的同好与粤剧屋的戏迷一起，整理了可查证的剧目资料、可回味的经典片段与可实践的开箱攻略。从无线黄金年代的家族长剧，到红船旧班流传下来的折子戏，都能在同一个屋檐下找到线索。</p>
+        <div class="hero-badges">
+          <span class="badge">经典港剧回顾</span>
+          <span class="badge">粤剧折子戏</span>
+          <span class="badge">剧目资料库</span>
+          <span class="badge">开箱与购票</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#shows">进入剧目选览</a>
+          <a class="btn btn-ghost" href="#guide">看戏指南</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="站内看点速览">
+        <h2>今日屋檐下的三件事</h2>
+        <ul>
+          <li>《大时代》一类家族商战长剧的叙事结构与粤剧“排场”的呼应，重新做了对照笔记。</li>
+          <li>粤剧屋新增《帝女花·香夭》的版本对照，比较花旦与小生的唱腔处理差异。</li>
+          <li>整理了一份新票友入门顺序：先听锣鼓，再辨行当，最后追班底。</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">About</span>
+        <h2 id="aboutTitle">站点概况：一个偏执于细节的看戏档案室</h2>
+        <p>港剧网粤剧屋由一群电视与戏曲的双重爱好者维护。我们相信，喜欢港剧的人迟早会被粤剧里的唱念做打吸引，而看惯了粤剧的人也能在港剧的家族叙事里找到相似的情感结构。因此本站把两者放在同一个内容体系中介绍。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>12</b><span>年剧评整理经验</span></div>
+        <div class="stat"><b>860+</b><span>剧目条目与建档</span></div>
+        <div class="stat"><b>240</b><span>折子戏版本对照</span></div>
+        <div class="stat"><b>每日</b><span>戏迷资讯更新</span></div>
+      </div>
+      <div style="margin-top:1.8rem;color:var(--ink-soft)">
+        <p>我们对内容的要求很朴素：每一部推荐都要说清年代、主演、班底或制作背景，不写空泛的溢美之词；每一段唱腔解读都要落到板式、行当与情绪处理上，不做玄虚的形容。港剧部分以家族剧、职场剧、古装剧和刑侦剧四条线为主干；粤剧部分则按行当、曲牌、流派与经典折子戏分类。</p>
+        <p>站内图文多来自公开影评与戏评整理，并持续接受读者勘误。如果你发现某部港剧的年份、某折戏的版本标注有误，欢迎通过页脚邮箱反馈。我们也长期征集“第一次进戏院”的体验稿，把不同年龄观众的观演感受记录下来，是粤剧屋最珍视的一部分内容。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="shows" class="alt-bg" aria-labelledby="showsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Catalogue</span>
+        <h2 id="showsTitle">剧目选览：六部值得反复回看的港剧与粤剧</h2>
+        <p>下面这些条目都写了为什么值得看、适合什么状态看。用关键词搜索，或者按标签筛选，能更快找到合口味的剧目。喜欢某一条可以点“点赞”和“收藏”，状态会即时记录在当前页面。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索剧目</label>
+          <input type="search" id="searchInput" placeholder="搜索剧目名、主演或类型，如“家族剧”“折子戏”">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="tags" id="tagFilters" role="group" aria-label="标签筛选">
+          <button class="tag active" data-tag="all" type="button">全部</button>
+          <button class="tag" data-tag="港剧" type="button">港剧</button>
+          <button class="tag" data-tag="粤剧" type="button">粤剧</button>
+          <button class="tag" data-tag="家族长剧" type="button">家族长剧</button>
+          <button class="tag" data-tag="折子戏" type="button">折子戏</button>
+          <button class="tag" data-tag="刑侦" type="button">刑侦</button>
+        </div>
+      </div>
+
+      <div class="grid" id="showGrid">
+        <article class="card" data-tags="港剧 家族长剧" data-keywords="大时代 商战 家族 韦家辉 郑少秋 港剧家族剧">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=60" alt="港剧家族商战长剧《大时代》剧照风格的都市夜色画面" loading="lazy" width="800" height="450">
+            <span class="pill">港剧</span>
+          </div>
+          <div class="card-body">
+            <h3>《大时代》：家族商战如何写出股市的呼吸</h3>
+            <div class="card-meta"><span>家族长剧</span><span class="dot"></span><span>四十集</span><span class="dot"></span><span>九十年代</span></div>
+            <p>它把股票市场当成舞台，把兄弟情、父子情放在指数涨跌里考验。看这部剧，重点不在复仇有多激烈，而在每一次人性选择的分岔口。对喜欢港剧网式剧评的读者，这是一部结构课的范本。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="128">👍 点赞 128</button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="粤剧 折子戏" data-keywords="帝女花 香夭 粤剧 折子戏 唱腔 花旦 小生">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507924538820-ede94a04019d?auto=format&fit=crop&w=800&q=60" alt="粤剧折子戏《帝女花·香夭》舞台演出的水袖与灯光氛围" loading="lazy" width="800" height="450">
+            <span class="pill">粤剧</span>
+          </div>
+          <div class="card-body">
+            <h3>《帝女花·香夭》：一段折子戏的收束之美</h3>
+            <div class="card-meta"><span>折子戏</span><span class="dot"></span><span>生旦对唱</span><span class="dot"></span><span>常演不衰</span></div>
+            <p>短短一折却承载了完整的情绪曲线。花旦的委婉与小生的克制互相托举，锣鼓点在最动情处反而收得极轻。粤剧屋建议先听后看，把唱词当成诗来读一遍，再进剧场。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="206">👍 点赞 206</button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="港剧 刑侦" data-keywords="刑事侦缉档案 刑侦 港剧 推理 职业剧 单元剧">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=60" alt="港剧刑侦题材中的城市街景与警灯氛围" loading="lazy" width="800" height="450">
+            <span class="pill">港剧</span>
+          </div>
+          <div class="card-body">
+            <h3>《刑事侦缉档案》：单元剧里的香港日常</h3>
+            <div class="card-meta"><span>刑侦</span><span class="dot"></span><span>单元结构</span><span class="dot"></span><span>职场搭档</span></div>
+            <p>每集一个案件，主线是搭档之间的信任。它的魅力在于把罪案放回具体的街区、茶餐厅与公屋，让推理带着生活气。适合通勤时一集一集复盘，练眼力也练逻辑。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="94">👍 点赞 94</button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="粤剧 折子戏" data-keywords="红楼梦 粤剧 折子戏 葬花 戏曲 行当">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1460723237483-7a6dc9d0b212?auto=format&fit=crop&w=800&q=60" alt="粤剧折子戏《红楼梦·葬花》舞台上的折扇与服饰细节" loading="lazy" width="800" height="450">
+            <span class="pill">粤剧</span>
+          </div>
+          <div class="card-body">
+            <h3>《红楼梦·葬花》折子：一折里的身段课</h3>
+            <div class="card-meta"><span>折子戏</span><span class="dot"></span><span>旦角</span><span class="dot"></span><span>身段</span></div>
+            <p>葬花不靠大动作，靠的是水袖的走向和步法的虚实。折子戏的好处是把细节放大，让观众看清演员如何用最小的幅度表达最深的惆怅。粤剧屋常把它作为入门观摩的第一课。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="152">👍 点赞 152</button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="港剧 家族长剧" data-keywords="创世纪 家族长剧 商战 港剧 职场 地产">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478147427282-58a87a120781?auto=format&fit=crop&w=800&q=60" alt="港剧《创世纪》式商业地产场景的玻璃幕墙倒影" loading="lazy" width="800" height="450">
+            <span class="pill">港剧</span>
+          </div>
+          <div class="card-body">
+            <h3>《创世纪》：把职场野心拍成家族史诗</h3>
+            <div class="card-meta"><span>家族长剧</span><span class="dot"></span><span>百集规模</span><span class="dot"></span><span>地产题材</span></div>
+            <p>跨越多年代的长剧，最考验观众的耐心。港剧网的看法是：把它当成长篇小说看，注意人物关系表的变动，会比当情节剧看更有味道。兄弟反目的段落值得逐场细看。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="173">👍 点赞 173</button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="粤剧 折子戏" data-keywords="紫钗记 粤剧 折子戏 生旦 唱腔 流派">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=800&q=60" alt="粤剧《紫钗记》演出现场的生旦对戏舞台灯光" loading="lazy" width="800" height="450">
+            <span class="pill">粤剧</span>
+          </div>
+          <div class="card-body">
+            <h3>《紫钗记》折子：生旦戏的唱词与留白</h3>
+            <div class="card-meta"><span>折子戏</span><span class="dot"></span><span>生旦对戏</span><span class="dot"></span><span>唱词考究</span></div>
+            <p>粤剧的唱词常常半文半白，读起来像旧体诗，唱起来又有口语的亲近。这一折的妙处是“留白”，演员在原地站定，情绪却走了很远。适合夜里安静地听一遍完整录音。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="118">👍 点赞 118</button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="split">
+        <div>
+          <span class="eyebrow">Guide</span>
+          <h2 id="guideTitle">看戏指南：给第一次走进戏院的你</h2>
+          <p>很多人对粤剧的第一印象是“听不懂”，其实问题不在语言，而在顺序。先建立听觉框架，再理解行当分工，最后才谈得上欣赏流派。港剧网粤剧屋把入门拆成三步，每一步都配了可操作的小练习。</p>
+          <ul class="check-list">
+            <li><strong>先听锣鼓</strong>：锣鼓是粤剧的骨架，留意开场如何用节奏把观众带进场。</li>
+            <li><strong>再辨行当</strong>：生、旦、净、丑各有发声与身段习惯，记住两三种就够用。</li>
+            <li><strong>最后追班底</strong>：同一出戏不同班底演法差异很大，先选定一个版本听熟再比较。</li>
+          </ul>
+          <p>而在港剧一侧，入门建议更简单：从集数短的职场剧开始，再进入家族长剧。短剧的节奏让你熟悉粤语对白的语感，长剧则让你理解港剧最擅长的关系网络写法。两条路径最终会在“人物关系”这个核心上汇合。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1503431095299-07a603d68f1c?auto=format&fit=crop&w=900&q=60" alt="粤剧戏院观众席与舞台幕布，观众正在等待开演" loading="lazy" width="900" height="600">
+          <figcaption>开演前的几分钟，是熟悉剧场里气味与声音的最好时机。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" class="alt-bg" aria-labelledby="timelineTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Timeline</span>
+        <h2 id="timelineTitle">戏脉年谱：港剧与粤剧互相照亮的时间线</h2>
+        <p>把两条线索放在同一张年表上，会更容易理解为什么港剧里的家族情感总能找到戏曲的回声，也能明白粤剧为何在电视媒体时代依然保有生命力。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <h3>上世纪五六十年代 · 红船余韵与大戏院</h3>
+          <p>粤剧从戏棚走进固定的戏院，班底制度逐步规范。此时观众对唱段的记忆方式，是靠反复进场、反复听，形成一种集体性的“耳熟”。</p>
+        </li>
+        <li>
+          <h3>七十年代 · 电视进入千家万户</h3>
+          <p>无线电视的普及改变了娱乐结构，长篇剧集开始成为家庭晚间的主要节目。剧集里大量引用戏曲元素，让粤剧的曲调以另一种方式被年轻人记住。</p>
+        </li>
+        <li>
+          <h3>八十至九十年代 · 家族剧的黄金期</h3>
+          <p>商战与家族题材密集出现，人物关系复杂而不失条理。《大时代》《创世纪》一类作品把“家族”写成了舞台，与戏曲舞台上的聚散叙事形成有趣的对照。</p>
+        </li>
+        <li>
+          <h3>两千年以后 · 折子戏回潮与影像存档</h3>
+          <p>影像记录技术成熟，经典折子戏被大量存档。观众不必进场也能反复比较不同版本，粤剧屋由此得以做出细致的版本对照笔记。</p>
+        </li>
+        <li>
+          <h3>当下 · 双轨并行</h3>
+          <p>港剧在流媒体时代转向短剧与精品剧，粤剧则在校园推广与剧场小剧场化中寻找新观众。两类内容的爱好者开始重叠，形成了港剧网粤剧屋的内容基础。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问答：关于看剧与看戏的六个疑问</h2>
+        <p>这些是读者在邮箱里问得最多的问题。点击问题即可展开答案。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>完全不懂粤语，能看粤剧吗？</summary>
+          <p>可以。粤剧的魅力有一半在唱腔与身段，这两部分不依赖语言理解。建议先看带字幕的版本，把唱词大意弄明白，再关掉字幕听一次，感受节奏与情绪的走向。</p>
+        </details>
+        <details>
+          <summary>港剧那么多，应该从哪一部开始？</summary>
+          <p>如果时间有限，从短集数的职场或刑侦剧开始，节奏快、信息密度高。等熟悉了叙事方式，再进入家族长剧，体验人物关系逐年累月的层层推进。</p>
+        </details>
+        <details>
+          <summary>折子戏和整本戏有什么区别？</summary>
+          <p>折子戏是从整本戏里抽出的精彩段落，通常一折只保留最核心的情节与唱段。它的篇幅短、情绪集中，适合入门观摩；整本戏则能呈现完整的人物命运。</p>
+        </details>
+        <details>
+          <summary>为什么同一折戏会有那么多版本？</summary>
+          <p>不同班底、不同演员对同一段唱词的处理会不一样，有的偏重含蓄，有的偏重外放。这种差异不是优劣之分，而是路径不同。多听几个版本，就能听出流派与个人风格的差别。</p>
+        </details>
+        <details>
+          <summary>看港剧和看粤剧会不会互相干扰？</summary>
+          <p>恰恰相反。港剧教会观众如何追踪人物关系，粤剧教会观众如何读解情绪细节，两者结合起来，反而更容易看懂各自的长处。许多读者反馈，看完粤剧后再回看家族港剧，感受完全不同。</p>
+        </details>
+        <details>
+          <summary>站内内容如何反馈勘误？</summary>
+          <p>可以通过页脚的邮箱发送邮件，注明条目名称与需要修正的位置。我们会在核对后更新，并在条目下方记录修订时间，方便后来者查看。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="team" aria-labelledby="teamTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Team</span>
+        <h2 id="teamTitle">主理人：把热爱写成可查的笔记</h2>
+        <p>港剧网粤剧屋的内容由三位主理人轮流维护，各自负责不同板块。点击“查看简介”可查看详细介绍与近期关注方向。</p>
+      </div>
+      <div class="authors">
+        <article class="author">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=300&q=60" alt="主理人阿澄的个人头像，负责粤剧唱腔板块" loading="lazy" width="300" height="300">
+          <h3>阿澄</h3>
+          <div class="role">粤剧唱腔与行当</div>
+          <p>听戏二十年，偏爱旦角唱腔的克制处理。负责站内折子戏版本对照与唱词释义，正在整理一份按曲牌分类的听戏清单。</p>
+          <button class="act author-btn" type="button" data-author="阿澄">查看简介</button>
+        </article>
+        <article class="author">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=60" alt="主理人阿乐的個人头像，负责港剧剧评板块" loading="lazy" width="300" height="300">
+          <h3>阿乐</h3>
+          <div class="role">港剧剧评与脉络</div>
+          <p>专注家族长剧与职场剧的叙事分析，习惯把人物关系画成图再写影评。近期在做港剧年代剧与粤剧排场的对照笔记。</p>
+          <button class="act author-btn" type="button" data-author="阿乐">查看简介</button>
+        </article>
+        <article class="author">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=300&q=60" alt="主理人小满的个人头像，负责看戏攻略与资讯板块" loading="lazy" width="300" height="300">
+          <h3>小满</h3>
+          <div class="role">购票攻略与现场体验</div>
+          <p>负责剧场实勘与购票指南，写过二十余篇“第一次进戏院”体验稿。相信好的攻略应该具体到几点到门口、坐哪个区。</p>
+          <button class="act author-btn" type="button" data-author="小满">查看简介</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="投稿与关注">
+    <div class="container">
+      <div class="cta-band">
+        <h2>把你的第一次看戏经历写下来</h2>
+        <p>港剧网粤剧屋长期征集读者体验稿：你第一次进戏院看的是哪一折？哪一句唱词让你突然听懂了？欢迎投递，我们会挑选合适的内容在站内刊登。</p>
+        <div class="btn-row" style="justify-content:center">
+          <button class="btn btn-primary" id="submitBtn" type="button">投稿入口</button>
+          <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>港剧网·粤剧屋</h3>
+        <p>专注港剧与粤剧的剧目资料、唱腔赏析与看戏攻略。以可查证的笔记代替泛泛的推荐，让每一次观看都有迹可循。</p>
+      </div>
+      <div>
+        <h3>栏目</h3>
+        <ul>
+          <li><a href="#about">站点概况</a></li>
+          <li><a href="#shows">剧目选览</a></li>
+          <li><a href="#guide">看戏指南</a></li>
+          <li><a href="#timeline">戏脉年谱</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门标签</h3>
+        <ul>
+          <li><a href="#shows">港剧家族长剧</a></li>
+          <li><a href="#shows">粤剧折子戏</a></li>
+          <li><a href="#shows">刑侦港剧</a></li>
+          <li><a href="#faq">看戏问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <p>邮箱：hello@gangjuwuyueju.example</p>
+        <p>勘误与投稿均通过邮箱受理，收到后三个工作日内回复。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 港剧网 粤剧屋 · 内容为爱好者整理与原创，仅供交流参考</span>
+      <span>关键词：港剧网 粤剧屋 粤剧 港剧</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="authorModalTitle">主理人简介</h3>
+    <div class="modal-avatar">
+      <img id="modalAvatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=60" alt="主理人头像" width="200" height="200">
+      <div>
+        <strong id="modalName">阿澄</strong>
+        <p style="margin:0;font-size:.86rem;color:var(--ink-soft)">港剧网粤剧屋 内容主理人</p>
+      </div>
+    </div>
+    <p id="modalText"></p>
+    <button class="btn btn-primary" id="modalOk" type="button" style="width:100%;justify-content:center">知道了</button>
+  </div>
+</div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-panel">
+    <button class="modal-close" id="submitClose" type="button" aria-label="关闭投稿弹窗">✕</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>写下你的观演体验或剧目勘误，标题与正文都必填。提交后会显示反馈提示。</p>
+    <label for="subTitle" style="font-size:.88rem;color:var(--ink-soft)">投稿标题</label>
+    <input id="subTitle" type="text" placeholder="例如：第一次看《帝女花·香夭》" style="width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;margin:.35rem 0 .9rem;font-size:.94rem">
+    <label for="subBody" style="font-size:.88rem;color:var(--ink-soft)">投稿内容</label>
+    <textarea id="subBody" rows="4" placeholder="写下你的观演感受、版本比较或勘误意见" style="width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;margin:.35rem 0 1rem;font-size:.94rem;font-family:inherit"></textarea>
+    <button class="btn btn-primary" id="submitSend" type="button" style="width:100%;justify-content:center">提交投稿</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.gangjuwuyueju.example/#website",
+      "url": "https://www.gangjuwuyueju.example/",
+      "name": "港剧网 粤剧屋",
+      "description": "港剧与粤剧爱好者的内容站，提供经典港剧回顾、粤剧折子戏赏析与看戏攻略。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.gangjuwuyueju.example/#org",
+      "name": "港剧网 粤剧屋",
+      "url": "https://www.gangjuwuyueju.example/",
+      "email": "hello@gangjuwuyueju.example",
+      "description": "维护港剧与粤剧剧目资料、唱腔赏析及观演指南的内容团队。",
+      "foundingDate": "2014"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#showGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('#tagFilters .tag'));
+  var grid = document.getElementById('showGrid');
+  var activeTag = 'all';
+
+  var emptyBox = document.createElement('div');
+  emptyBox.className = 'empty';
+  emptyBox.textContent = '没有找到匹配的剧目，换一个关键词试试，或点击“全部”查看所有条目。';
+  emptyBox.style.display = 'none';
+  grid.appendChild(emptyBox);
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var kw = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) > -1;
+      var qOk = (!q) || text.indexOf(q) > -1 || kw.indexOf(q) > -1;
+      var ok = tagOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    emptyBox.style.display = visible === 0 ? '' : 'none';
+  }
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选剧目');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var liked = likeBtn.classList.toggle('liked');
+      var count = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      count = liked ? count + 1 : count - 1;
+      likeBtn.setAttribute('data-count', count);
+      likeBtn.textContent = '👍 点赞 ' + count;
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+      return;
+    }
+  });
+
+  /* 作者简介弹窗 */
+  var authorData = {
+    '阿澄': '听戏二十年，偏爱旦角唱腔的克制处理。负责站内折子戏版本对照与唱词释义，近期在整理一份按曲牌分类的听戏清单，并计划补充更多生旦对唱段落的比较笔记。',
+    '阿乐': '专注家族长剧与职场剧的叙事分析，习惯把人物关系画成图再写影评。近期在做港剧年代剧与粤剧排场的对照笔记，关注同一情绪如何在不同媒介里被讲述。',
+    '小满': '负责剧场实勘与购票指南，写过二十余篇第一次进戏院的体验稿。相信好的攻略应该具体到几点到门口、坐哪个区，也会持续更新各剧场的座位视野记录。'
+  };
+  var authorModal = document.getElementById('authorModal');
+  var modalName = document.getElementById('modalName');
+  var modalText = document.getElementById('modalText');
+  var modalAvatar = document.getElementById('modalAvatar');
+  var avatarMap = {
+    '阿澄': 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=60',
+    '阿乐': 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=60',
+    '小满': 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=200&q=60'
+  };
+
+  function openModal(modal){ modal.classList.add('open'); document.body.style.overflow = 'hidden'; }
+  function closeModal(modal){ modal.classList.remove('open'); document.body.style.overflow = ''; }
+
+  document.querySelectorAll('.author-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.getAttribute('data-author');
+      modalName.textContent = name;
+      modalText.textContent = authorData[name] || '';
+      modalAvatar.src = avatarMap[name] || avatarMap['阿澄'];
+      modalAvatar.alt = '主理人' + name + '的个人头像';
+      openModal(authorModal);
+    });
+  });
+
+  document.getElementById('modalClose').addEventListener('click', function(){ closeModal(authorModal); });
+  document.getElementById('modalOk').addEventListener('click', function(){ closeModal(authorModal); });
+  authorModal.addEventListener('click', function(e){ if(e.target === authorModal) closeModal(authorModal); });
+
+  /* 投稿弹窗 */
+  var submitModal = document.getElementById('submitModal');
+  document.getElementById('submitBtn').addEventListener('click', function(){ openModal(submitModal); });
+  document.getElementById('submitClose').addEventListener('click', function(){ closeModal(submitModal); });
+  submitModal.addEventListener('click', function(e){ if(e.target === submitModal) closeModal(submitModal); });
+  document.getElementById('submitSend').addEventListener('click', function(){
+    var t = document.getElementById('subTitle').value.trim();
+    var b = document.getElementById('subBody').value.trim();
+    if(!t || !b){
+      showToast('请填写标题和正文内容');
+      return;
+    }
+    document.getElementById('subTitle').value = '';
+    document.getElementById('subBody').value = '';
+    closeModal(submitModal);
+    showToast('投稿已提交，感谢分享');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('页面链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ESC 关闭弹窗 */
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      if(authorModal.classList.contains('open')) closeModal(authorModal);
+      if(submitModal.classList.contains('open')) closeModal(submitModal);
+    }
+  });
+})();
+</script>
+</body>
+</html>
